@@ -1,3 +1,7 @@
 **/node_modules/
 **/.env
 **/*.env
+
+Mongodb_pwd.txt
+.env
+.env.*
