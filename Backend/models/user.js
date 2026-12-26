@@ -39,7 +39,7 @@ const userSchema = new mongoose.Schema({
     phone:{
         type: String,
         required: [true,"please enter your phone number"],
-        match: [/^\d{10}$/, "please enter valid phone number"]
+        match: [/^[0-9]{10}$/, "please enter valid phone number"]
     },
     role: {
         type: String,
